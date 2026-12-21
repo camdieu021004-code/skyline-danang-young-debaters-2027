@@ -1,0 +1,1488 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thông tin giải đấu · DANANG YOUNG DEBATERS 2027 — Hệ thống Giáo dục Sky-Line</title>
+  <meta name="description" content="DANANG YOUNG DEBATERS 2027 — Sân chơi tranh biện tiếng Anh chuẩn mực do Hệ thống Giáo dục Sky-Line khởi xướng dành cho học sinh lớp 4–12 toàn TP. Đà Nẵng theo thể thức World Scholar’s Cup.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lexend:wght@300;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/dyd-style.css">
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+  <!-- Top Reading Progress Bar -->
+  <div id="bar" aria-hidden="true"></div>
+  <a class="skip" href="#noi-dung">Bỏ qua tới nội dung</a>
+
+  <!-- Fixed VSDC-Style Navigation Header -->
+  <header class="nav" id="nav">
+    <div class="w">
+      <a class="brand" href="#top" aria-label="DANANG YOUNG DEBATERS 2027, trang chủ">
+        <span class="brand-mark" aria-hidden="true">DYD</span>
+        <span class="brand-txt">
+          <b>DANANG <span>YOUNG DEBATERS</span></b>
+          <small>Hệ thống Giáo dục Sky-Line</small>
+          <span class="brand-cambridge">Trung tâm Khảo thí Ủy quyền Cambridge English VN720</span>
+        </span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a class="cur" href="#gioi-thieu" data-i18n="nav_info_short">Thông tin</a></li>
+        <li><a href="#quy-mo" data-i18n="nav_scale">Quy mô</a></li>
+        <li><a href="#luat-thi" data-i18n="nav_format_short">Thể thức</a></li>
+        <li><a href="#mot-ngay-thi" data-i18n="nav_schedule">Lịch trình</a></li>
+        <li><a href="#giai-thuong" data-i18n="nav_awards">Giải thưởng</a></li>
+        <li><a href="#le-phi" data-i18n="nav_fees">Lệ phí</a></li>
+        <li><a href="#lien-he" data-i18n="nav_contact">Liên hệ</a></li>
+      </ul>
+
+      <span class="cd-p" id="cdp" role="timer" aria-label="Đếm ngược thời gian nhận đơn">
+        <i class="cd-dot" aria-hidden="true"></i>
+        <span class="cd-st">
+          <span class="cd-l" id="reg-countdown-label" data-i18n="countdown_label">Đóng đơn sau:</span>
+          <span class="cd-num" id="countdown-display">
+            <b id="cd-d">00</b><small data-i18n="nav_days">ngày</small>
+            <b id="cd-h">00</b><em>:</em><b id="cd-m">00</b><em>:</em><b id="cd-s">00</b>
+          </span>
+        </span>
+      </span>
+
+      <button class="btn btn-gold" id="header-register-btn" type="button" data-scroll-reg data-i18n="btn_register">Đăng ký</button>
+
+      <button class="lsw" id="langSwitch" type="button" data-cur="vi" aria-label="Chuyển ngôn ngữ Tiếng Việt / English" title="Switch language">
+        <i></i>
+        <span>VIE</span>
+        <span>ENG</span>
+      </button>
+
+      <button class="burger" id="burger" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="mnav">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+
+    <nav class="mnav" id="mnav" aria-label="Menu di động" hidden>
+      <a class="cur" href="#gioi-thieu" data-i18n="nav_about">Giới thiệu</a>
+      <a href="#quy-mo" data-i18n="nav_scale">Quy mô</a>
+      <a href="#luat-thi" data-i18n="nav_format">Thể thức 2027</a>
+      <a href="#mot-ngay-thi" data-i18n="nav_schedule">Một ngày thi</a>
+      <a href="#giai-thuong" data-i18n="nav_awards">Giải thưởng</a>
+      <a href="#le-phi" data-i18n="nav_fees">Lệ phí</a>
+      <a href="#hanh-trinh-thi-sinh" data-i18n="nav_journey">Hành trình thí sinh</a>
+      <a href="#dang-ky" data-i18n="btn_register">Đăng ký</a>
+    </nav>
+  </header>
+
+  <main id="top" tabindex="-1">
+    <div id="noi-dung">
+
+      <!-- Page Hero (VSDC Layout + Official Key Visual + #00A19A Teal · Gold · Purple) -->
+      <section class="phero">
+        <div class="phero-bg" aria-hidden="true">
+          <img src="images/dyd-hero.jpg" alt="">
+        </div>
+        <div class="w">
+          <div class="phero-grid">
+            <div>
+              <p class="crumb">
+                <a href="#top" data-i18n="breadcrumb_home">Trang chủ</a> / <span data-i18n="breadcrumb_info">Thông tin giải đấu</span>
+              </p>
+              <div class="hero-badge">
+                <i data-lucide="award"></i>
+                <span data-i18n="hero_badge"><span class="nowrap">Hệ thống Giáo dục Sky-Line</span> · <span class="nowrap">Thể thức World Scholar’s Cup</span></span>
+              </div>
+              <h1 class="big" data-i18n="hero_title">THÔNG TIN <span class="nowrap">GIẢI ĐẤU</span></h1>
+              <p class="sub" data-i18n="hero_subtitle">
+                <span class="nowrap">DANANG YOUNG DEBATERS 2027</span> là sân chơi tranh biện tiếng&nbsp;Anh do <span class="nowrap">Hệ thống Giáo dục Sky-Line</span> khởi&nbsp;xướng, dành cho học sinh từ <span class="nowrap">lớp 4 đến lớp 12</span> trên toàn <span class="nowrap">TP. Đà Nẵng</span> theo thể thức <span class="nowrap">World Scholar’s Cup</span>.
+              </p>
+              <div class="vg-tags">
+                <span data-i18n="stat_age_val">9 – 18 tuổi</span>
+                <span data-i18n="stat_scope_val">TP. Đà Nẵng</span>
+                <span data-i18n="stat_team_val">Đội 3 thí sinh</span>
+                <span data-i18n="stat_div_val">3 bảng đấu</span>
+                <span data-i18n="stat_round_val">3 vòng thi</span>
+                <span style="background:var(--purple-soft);color:var(--purple-light);box-shadow:inset 0 0 0 1px rgba(216,180,254,.4)">Nhận đơn: 21/12 – 31/12/2026</span>
+              </div>
+              <div class="phero-ctas">
+                <button class="btn btn-gold" type="button" data-scroll-reg>
+                  <span data-i18n="hero_cta_primary">Đăng ký dự thi 2027</span>
+                  <i data-lucide="arrow-right" style="width:17px;height:17px"></i>
+                </button>
+                <a class="btn btn-ghost" href="#luat-thi">
+                  <i data-lucide="book-open" style="width:17px;height:17px;color:var(--gold)"></i>
+                  <span data-i18n="hero_cta_secondary">Xem thể thức mới</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="phero-visual">
+              <img src="images/dyd-hero.jpg" alt="DANANG YOUNG DEBATERS 2027 — Hệ thống Giáo dục Sky-Line Key Visual" fetchpriority="high">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sticky Sub-navigation Pill Bar -->
+      <nav class="subnav" aria-label="Trong trang này">
+        <div class="w">
+          <a href="#gioi-thieu" class="on" data-section="gioi-thieu" data-i18n="nav_about">Giới thiệu</a>
+          <a href="#quy-mo" data-section="quy-mo" data-i18n="nav_scale">Quy mô</a>
+          <a href="#luat-thi" data-section="luat-thi" data-i18n="nav_rules">Luật thi</a>
+          <a href="#mot-ngay-thi" data-section="mot-ngay-thi" data-i18n="nav_schedule">Một ngày thi</a>
+          <a href="#giai-thuong" data-section="giai-thuong" data-i18n="nav_awards">Giải thưởng</a>
+          <a href="#le-phi" data-section="le-phi" data-i18n="nav_fees">Lệ phí</a>
+          <a href="#hanh-trinh-thi-sinh" data-section="hanh-trinh-thi-sinh" data-i18n="nav_journey">Hành trình thí sinh</a>
+          <a href="#dang-ky" data-section="dang-ky" data-i18n="btn_register">Đăng ký</a>
+        </div>
+      </nav>
+
+      <!-- Section 1: Giới thiệu (VSDC .two layout + 3D Crystal Rubik's Cube) -->
+      <section class="pg" id="gioi-thieu">
+        <div class="w two">
+          <div>
+            <span class="lbl" data-i18n="about_kicker">DANANG YOUNG DEBATERS 2027</span>
+            <div class="vg-emblem">
+              <div class="vg-emblem-main"><span>DYD</span> 2027</div>
+              <div class="vg-emblem-sub">Empowering Young Voices – Inspiring Critical Thinkers</div>
+              <p class="muted" style="margin:14px 0 0;font-size:14.5px;line-height:1.62">
+                Lấy cảm hứng từ <mark class="hl">khối Rubik pha&nbsp;lê</mark> – nơi mỗi góc nhìn chỉ thấy tối đa ba&nbsp;mặt và luôn có những mặt khuất phía&nbsp;sau, giải đấu mời gọi người trẻ bước ra khỏi bề mặt quen thuộc để xoay chuyển vấn&nbsp;đề và soi chiếu những góc&nbsp;ẩn.
+              </p>
+
+              <!-- 3D Rotating Crystal Rubik's Cube -->
+              <div class="rubik-wrap">
+                <div id="rubik-stage" class="rubik-scene">
+                  <div id="rubik-cube" class="rubik-cube">
+                    <div class="rubik-face rubik-front"><div class="rubik-cell cell-navy"></div><div class="rubik-cell cell-crystal"></div><div class="rubik-cell cell-gold"></div><div class="rubik-cell cell-crystal"></div><div class="rubik-cell cell-navy"></div><div class="rubik-cell cell-crystal"></div><div class="rubik-cell cell-rose"></div><div class="rubik-cell cell-crystal"></div><div class="rubik-cell cell-navy"></div></div>
+                    <div class="rubik-face rubik-back"><div class="rubik-cell cell-gold"></div><div class="rubik-cell cell-silver"></div><div class="rubik-cell cell-navy"></div><div class="rubik-cell cell-silver"></div><div class="rubik-cell cell-gold"></div><div class="rubik-cell cell-crystal"></div><div class="rubik-cell cell-navy"></div><div class="rubik-cell cell-rose"></div><div class="rubik-cell cell-teal"></div></div>
+                    <div class="rubik-face rubik-right"><div class="rubik-cell cell-teal"></div><div class="rubik-cell cell-crystal"></div><div class="rubik-cell cell-navy"></div><div class="rubik-cell cell-crystal"></div><div class="rubik-cell cell-rose"></div><div class="rubik-cell cell-gold"></div><div class="rubik-cell cell-navy"></div><div class="rubik-cell cell-crystal"></div><div class="rubik-cell cell-rose"></div></div>
+                    <div class="rubik-face rubik-left"><div class="rubik-cell cell-crystal"></div><div class="rubik-cell cell-gold"></div><div class="rubik-cell cell-teal"></div><div class="rubik-cell cell-navy"></div><div class="rubik-cell cell-crystal"></div><div class="rubik-cell cell-silver"></div><div class="rubik-cell cell-gold"></div><div class="rubik-cell cell-rose"></div><div class="rubik-cell cell-crystal"></div></div>
+                    <div class="rubik-face rubik-top"><div class="rubik-cell cell-silver"></div><div class="rubik-cell cell-crystal"></div><div class="rubik-cell cell-gold"></div><div class="rubik-cell cell-crystal"></div><div class="rubik-cell cell-teal"></div><div class="rubik-cell cell-rose"></div><div class="rubik-cell cell-navy"></div><div class="rubik-cell cell-silver"></div><div class="rubik-cell cell-crystal"></div></div>
+                    <div class="rubik-face rubik-bottom"><div class="rubik-cell cell-navy"></div><div class="rubik-cell cell-rose"></div><div class="rubik-cell cell-crystal"></div><div class="rubik-cell cell-gold"></div><div class="rubik-cell cell-navy"></div><div class="rubik-cell cell-teal"></div><div class="rubik-cell cell-crystal"></div><div class="rubik-cell cell-silver"></div><div class="rubik-cell cell-gold"></div></div>
+                  </div>
+                </div>
+                <div class="rubik-info">
+                  <span class="rubik-badge"><i data-lucide="box" style="width:14px;height:14px"></i> Biểu tượng Rubik Pha&nbsp;Lê</span>
+                  <p>Xoay chuyển đa&nbsp;chiều để nhìn thấy những góc&nbsp;ẩn phía sau mỗi luận&nbsp;điểm.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="prose">
+            <span class="lbl">Tinh thần tranh biện</span>
+            <h2 class="h2" style="margin-bottom:20px" data-i18n="about_title">“Empowering Young&nbsp;Voices – <span class="gold">Inspiring Critical&nbsp;Thinkers</span>”.</h2>
+            <p>
+              Tranh biện không chỉ là bảo vệ góc nhìn đầu tiên mình&nbsp;thấy, mà là rèn luyện <mark class="hl">sự minh bạch của lý&nbsp;lẽ</mark> và <mark class="hl">bản lĩnh tư duy phản&nbsp;biện</mark>. Qua từng vòng&nbsp;đấu, thế hệ trẻ học cách nhìn thấu điều người khác chưa kịp nhận&nbsp;ra, mở rộng thế giới&nbsp;quan và tự tin tỏa sáng bằng chính tiếng nói của&nbsp;mình.
+            </p>
+            <p>
+              Bước qua giải đấu&nbsp;này, mỗi thí sinh sẽ sẵn sàng vươn&nbsp;xa trên hành trình chinh phục các <mark class="hl">đấu trường lớn&nbsp;hơn</mark>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Quy mô giải đấu & Cấu trúc 03 vòng thi -->
+      <section class="pg alt" id="quy-mo">
+        <div class="w">
+          <span class="lbl" data-i18n="scale_kicker">Quy mô giải đấu</span>
+          <h2 class="h2" data-i18n="scale_title">3&nbsp;Bảng thi &amp; <span class="gold nowrap">Cấu trúc 03 vòng thi</span></h2>
+
+          <!-- 4 KPI Metrics in 1 Compact Row (Clean, no small sub-numbers) -->
+          <div class="kpi-strip">
+            <div class="kpi-box">
+              <span class="kpi-val">42 đội</span>
+              <span class="kpi-lbl">Tổng đội tham gia</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-val">126 lượt</span>
+              <span class="kpi-lbl">Thí sinh tranh tài</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-val">63 trận</span>
+              <span class="kpi-lbl">Trận Debate chính thức</span>
+            </div>
+            <div class="kpi-box is-purple">
+              <span class="kpi-val">Debate Showcase</span>
+              <span class="kpi-lbl">Tranh biện trình diễn</span>
+            </div>
+          </div>
+
+          <!-- Dual Compact Panel: Left = 3 Divisions | Right = 3 Rounds -->
+          <div class="scale-dual">
+            <div class="scale-panel">
+              <div class="scale-panel-head">
+                <h3>3 Bảng thi (Divisions)</h3>
+              </div>
+              <div class="compact-list">
+                <div class="compact-row">
+                  <div class="compact-left">
+                    <span class="div-pill is-teal nowrap">D1</span>
+                    <div>
+                      <div class="compact-title">Junior</div>
+                      <div class="compact-desc">Lớp 4 – Lớp 5</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="compact-row is-gold">
+                  <div class="compact-left">
+                    <span class="div-pill is-gold nowrap">D2</span>
+                    <div>
+                      <div class="compact-title">Intermediate</div>
+                      <div class="compact-desc">Lớp 6 – Lớp 8</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="compact-row is-purple">
+                  <div class="compact-left">
+                    <span class="div-pill is-purple nowrap">D3</span>
+                    <div>
+                      <div class="compact-title">Senior</div>
+                      <div class="compact-desc">Lớp 9 – Lớp 12</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="scale-panel">
+              <div class="scale-panel-head">
+                <h3>Lộ trình 3 vòng thi / bảng</h3>
+              </div>
+              <div class="compact-list">
+                <div class="compact-row">
+                  <div class="compact-left">
+                    <span class="round-num nowrap">Round 1</span>
+                    <div>
+                      <div class="compact-title">Initial Debate</div>
+                      <div class="compact-desc">Ghép cặp ngẫu nhiên</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="compact-row is-gold">
+                  <div class="compact-left">
+                    <span class="round-num is-gold nowrap">Round 2</span>
+                    <div>
+                      <div class="compact-title">Competitive Debate</div>
+                      <div class="compact-desc">Theo kết quả Round 1</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="compact-row is-purple">
+                  <div class="compact-left">
+                    <span class="round-num is-purple nowrap">Round 3</span>
+                    <div>
+                      <div class="compact-title">Final Debate</div>
+                      <div class="compact-desc">Theo BXH tạm thời</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Compact Debate Showcase Banner -->
+          <div class="showcase-box" style="margin-top:20px;padding:22px 26px">
+            <div class="showcase-copy">
+              <span class="nm-pill"><i data-lucide="sparkles"></i> Debate Showcase · Tranh biện trình diễn</span>
+              <p>
+                Sau <span class="nowrap">03 vòng thi</span> chính&nbsp;thức, <span class="nowrap">Ban Tổ chức</span> chọn những thí sinh xuất sắc nhất tranh biện trình diễn tại <strong class="nowrap">Lễ Tổng kết và Trao giải</strong>.
+              </p>
+              <small>(Không tính vào điểm tích lũy và không ảnh hưởng thứ hạng chính thức của cá nhân &amp; đội thi.)</small>
+            </div>
+            <button class="btn btn-gold" type="button" data-scroll-reg>
+              <span>Đăng ký đội thi</span>
+              <i data-lucide="arrow-right" style="width:17px;height:17px"></i>
+            </button>
+          </div>
+
+          <div class="info-note">
+            <i data-lucide="info"></i>
+            <span><strong>Ghi chú:</strong> Cân đối lập trường <em>Affirmative</em> và <em>Negative</em> để mọi đội trải nghiệm cả hai vị&nbsp;trí; tất cả các đội đều thi đủ <span class="nowrap">03 vòng</span>.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Thể thức Tranh biện (VSDC .moi Spotlight + Dynamic Zigzag .mflow) -->
+      <section class="moi" id="luat-thi" aria-labelledby="tt-h">
+        <div class="w">
+          <div class="moi-h">
+            <span class="nm-pill"><i data-lucide="mic-2"></i> <span data-i18n="nav_format">Thể thức 2027</span></span>
+            <h2 class="h2" id="tt-h" data-i18n="format_title">Sáu lượt nói, hai đội <span class="gold">luân&nbsp;phiên</span></h2>
+            <p class="muted" style="margin:12px auto 0">Mô phỏng thể thức <span class="nowrap">World Scholar’s Cup</span>, thi hoàn toàn bằng tiếng&nbsp;Anh.</p>
+          </div>
+
+          <div class="nm-bx">
+            <p class="tt-prep">
+              <i data-lucide="timer"></i>
+              <span><b class="nowrap">15 phút</b> chuẩn bị kiến&nbsp;nghị, rồi <b class="nowrap">45 phút</b> thi đấu và nhận&nbsp;xét. Không dùng thiết bị có kết nối mạng khi chuẩn&nbsp;bị.</span>
+            </p>
+
+            <div class="mflow-w">
+              <span class="lbl" data-i18n="format_kicker">Nhịp một trận đấu</span>
+              <h3>Sáu lượt nói, hai đội luân&nbsp;phiên</h3>
+              <p>Mỗi thí sinh nói tối đa <span class="nowrap">4 phút</span>. Giữa hai lượt có <span class="nowrap">1 phút</span> để đội tiếp theo thảo&nbsp;luận. Hết sáu&nbsp;lượt, hai đội nhận xét&nbsp;nhau rồi nghe giám khảo phân&nbsp;tích.</p>
+
+              <div class="mleg">
+                <span class="a"><i></i><span>Ủng hộ (Affirmative)</span></span>
+                <span class="n"><i></i><span>Phản đối (Negative)</span></span>
+              </div>
+
+              <div class="mflow" id="mflow">
+                <svg id="mfl" aria-hidden="true">
+                  <defs>
+                    <marker id="mah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                      <path d="M0 1L7 4L0 7" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="1.5"/>
+                    </marker>
+                    <marker id="mahg" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                      <path d="M0 1L7 4L0 7" fill="none" stroke="#FFCE5C" stroke-width="1.9"/>
+                    </marker>
+                  </defs>
+                </svg>
+
+                <button type="button" class="mst a" data-step="0" style="grid-row:1"><small>Ủng hộ</small><b>Diễn giả 1</b><em>4′</em></button>
+                <button type="button" class="mst n" data-step="1" style="grid-row:1"><small>Phản đối</small><b>Diễn giả 1</b><em>4′</em></button>
+                <button type="button" class="mst a" data-step="2" style="grid-row:2"><small>Ủng hộ</small><b>Diễn giả 2</b><em>4′</em></button>
+                <button type="button" class="mst n" data-step="3" style="grid-row:2"><small>Phản đối</small><b>Diễn giả 2</b><em>4′</em></button>
+                <button type="button" class="mst a" data-step="4" style="grid-row:3"><small>Ủng hộ</small><b>Diễn giả 3</b><em>4′</em></button>
+                <button type="button" class="mst n" data-step="5" style="grid-row:3"><small>Phản đối</small><b>Diễn giả 3</b><em>4′</em></button>
+                <button type="button" class="mst n" data-step="6" style="grid-row:4"><small>Phản đối</small><b>Nhận xét đội bạn</b><em>1′30″</em></button>
+                <button type="button" class="mst a" data-step="7" style="grid-row:4"><small>Ủng hộ</small><b>Nhận xét đội bạn</b><em>1′30″</em></button>
+                <button type="button" class="mst j" data-step="8" style="grid-row:5"><small>Giám khảo</small><b>Phản hồi và phân tích</b></button>
+              </div>
+
+              <div class="mrules">
+                <div>
+                  <b>Không hỏi xen ngang</b>
+                  Không có câu hỏi xen (POI) trong lượt nói của đội&nbsp;bạn.
+                </div>
+                <div>
+                  <b>Không có lượt tổng kết</b>
+                  Trận kết thúc sau lượt <span class="nowrap">Diễn giả 3</span> phe Phản&nbsp;đối.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Một ngày thi đấu tại Sky-Line Global -->
+      <section class="pg" id="mot-ngay-thi">
+        <div class="w">
+          <div class="sec-head">
+            <div>
+              <span class="lbl">Timeline ngày thi đấu</span>
+              <h2 class="h2">Một ngày thi đấu tại <span class="gold nowrap">Sky-Line Global</span></h2>
+              <p class="muted">Lịch trình dự kiến từ đón tiếp check-in buổi&nbsp;sáng đến lễ trao giải và bế mạc buổi&nbsp;chiều.</p>
+            </div>
+            <div class="filter-bar" role="group" aria-label="Lọc lịch trình">
+              <button type="button" data-sched="all" class="filter-btn sched-btn active">Cả ngày</button>
+              <button type="button" data-sched="morning" class="filter-btn sched-btn">Buổi sáng</button>
+              <button type="button" data-sched="afternoon" class="filter-btn sched-btn">Buổi chiều</button>
+            </div>
+          </div>
+
+          <div id="timeline-grid-wrapper" class="day2">
+            <!-- Morning -->
+            <div id="sched-morning" class="dcol">
+              <div class="dh-wrap">
+                <div>
+                  <h3 class="dh">Buổi sáng</h3>
+                  <div class="dh-sub">07:15 – 13:00 · Khai mạc, Trận&nbsp;1 &amp; Trận&nbsp;2</div>
+                </div>
+                <span class="scale-chip nowrap">7 mốc</span>
+              </div>
+              <ul class="sched">
+                <li>
+                  <div class="sched-row"><time>07:15 – 08:00</time><strong>Đón tiếp và check-in</strong></div>
+                </li>
+                <li>
+                  <div class="sched-row"><time>08:00 – 08:45</time><strong>Lễ khai mạc, phổ biến quy&nbsp;chế</strong></div>
+                </li>
+                <li>
+                  <div class="sched-row"><time>08:45 – 09:00</time><strong>Di chuyển về phòng thi, ổn&nbsp;định</strong></div>
+                </li>
+                <li class="vd">
+                  <div class="sched-row"><time>09:00 – 10:00</time><strong>Tranh biện, trận&nbsp;1</strong></div>
+                  <p>Round 1 · Initial Debate</p>
+                </li>
+                <li>
+                  <div class="sched-row"><time>10:00 – 10:30</time><strong>Giải lao và tổng hợp kết&nbsp;quả</strong></div>
+                </li>
+                <li class="vd">
+                  <div class="sched-row"><time>10:30 – 11:30</time><strong>Tranh biện, trận&nbsp;2</strong></div>
+                  <p>Round 2 · Competitive Debate</p>
+                </li>
+                <li>
+                  <div class="sched-row"><time>11:30 – 13:00</time><strong>Nghỉ ngơi</strong></div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Afternoon -->
+            <div id="sched-afternoon" class="dcol">
+              <div class="dh-wrap">
+                <div>
+                  <h3 class="dh">Buổi chiều</h3>
+                  <div class="dh-sub">13:00 – 17:30 · Trận&nbsp;3, Showcase &amp; Trao&nbsp;giải</div>
+                </div>
+                <span class="scale-chip nowrap" style="background:var(--purple-soft);color:var(--purple-light);border-color:rgba(216,180,254,.35)">5 mốc</span>
+              </div>
+              <ul class="sched">
+                <li>
+                  <div class="sched-row"><time>13:00 – 13:30</time><strong>Ổn định và chuẩn bị phiên&nbsp;chiều</strong></div>
+                </li>
+                <li class="vd">
+                  <div class="sched-row"><time>13:30 – 14:30</time><strong>Tranh biện, trận&nbsp;3</strong></div>
+                  <p>Round 3 · Final Debate</p>
+                </li>
+                <li>
+                  <div class="sched-row"><time>14:30 – 15:30</time><strong>Tổng hợp kết quả, nhận xét chuyên&nbsp;môn – Tea&nbsp;break, giao&nbsp;lưu</strong></div>
+                </li>
+                <li class="vd">
+                  <div class="sched-row"><time>15:30 – 16:30</time><strong>Debate Showcase, tranh biện&nbsp;mẫu</strong></div>
+                </li>
+                <li class="hl">
+                  <div class="sched-row"><time>16:30 – 17:30</time><strong>Văn nghệ, lễ trao giải và bế&nbsp;mạc</strong></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Giải thưởng trên mỗi bảng -->
+      <section class="pg alt" id="giai-thuong">
+        <div class="w">
+          <div class="sec-head">
+            <div>
+              <span class="lbl">Cơ cấu giải thưởng</span>
+              <h2 class="h2">Giải thưởng <span class="gold nowrap">trên mỗi bảng</span></h2>
+              <p class="muted">Áp dụng cho từng bảng đấu: <span class="nowrap">D1 Junior</span> · <span class="nowrap">D2 Intermediate</span> · <span class="nowrap">D3 Senior</span>.</p>
+            </div>
+            <div class="filter-bar" role="group" aria-label="Lọc hạng mục giải thưởng">
+              <button type="button" data-award="all" class="filter-btn award-filter-btn active">Tất cả</button>
+              <button type="button" data-award="team" class="filter-btn award-filter-btn">Đồng đội</button>
+              <button type="button" data-award="individual" class="filter-btn award-filter-btn">Cá nhân</button>
+              <button type="button" data-award="overall" class="filter-btn award-filter-btn">Tổng hợp</button>
+            </div>
+          </div>
+
+          <!-- Hạng mục Đồng đội -->
+          <div data-award-group="team" class="award-card">
+            <h3 class="nm-grp"><i data-lucide="trophy" style="width:20px;height:20px"></i> Hạng mục Đồng đội</h3>
+            <div class="awards-3">
+              <article class="aw aw-champ">
+                <div>
+                  <div class="aw-top">
+                    <span class="aw-tag">Giải Quán quân</span>
+                    <i data-lucide="crown" style="width:22px;height:22px;color:var(--gold)"></i>
+                  </div>
+                  <div class="aw-prize nowrap">2.000.000 VNĐ</div>
+                  <ul class="aw-list">
+                    <li><i data-lucide="check"></i><span>01 Cúp vô&nbsp;địch</span></li>
+                    <li><i data-lucide="check"></i><span>Huy chương Vàng</span></li>
+                    <li><i data-lucide="check"></i><span>Giấy chứng nhận Quán&nbsp;quân</span></li>
+                    <li><i data-lucide="sparkles"></i><span style="color:var(--gold-2);font-weight:600">Tài trợ 100% lệ phí cho 01&nbsp;suất thi Cambridge trong năm&nbsp;2027</span></li>
+                    <li><i data-lucide="check"></i><span>Quà tặng từ Sky-Line &amp; Nhà tài trợ đồng&nbsp;hành</span></li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="aw">
+                <div>
+                  <div class="aw-top">
+                    <span class="aw-tag">Giải Á quân</span>
+                    <i data-lucide="medal" style="width:22px;height:22px;color:var(--ice)"></i>
+                  </div>
+                  <div class="aw-prize nowrap">1.500.000 VNĐ</div>
+                  <ul class="aw-list">
+                    <li><i data-lucide="check"></i><span>01 Cúp Á&nbsp;quân</span></li>
+                    <li><i data-lucide="check"></i><span>Huy chương Bạc</span></li>
+                    <li><i data-lucide="check"></i><span>Giấy chứng nhận Á&nbsp;quân</span></li>
+                    <li><i data-lucide="check"></i><span>Quà tặng từ Sky-Line &amp; Nhà tài trợ đồng&nbsp;hành</span></li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="aw">
+                <div>
+                  <div class="aw-top">
+                    <span class="aw-tag" style="background:var(--purple-soft);color:var(--purple-light)">Giải Quý quân</span>
+                    <i data-lucide="award" style="width:22px;height:22px;color:var(--purple-light)"></i>
+                  </div>
+                  <div class="aw-prize nowrap">1.000.000 VNĐ</div>
+                  <ul class="aw-list">
+                    <li><i data-lucide="check"></i><span>01 Cúp Quý&nbsp;quân</span></li>
+                    <li><i data-lucide="check"></i><span>Huy chương Đồng</span></li>
+                    <li><i data-lucide="check"></i><span>Giấy chứng nhận Quý&nbsp;quân</span></li>
+                    <li><i data-lucide="check"></i><span>Quà tặng từ Sky-Line &amp; Nhà tài trợ đồng&nbsp;hành</span></li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Hạng mục Cá nhân -->
+          <div data-award-group="individual" class="award-card">
+            <h3 class="nm-grp"><i data-lucide="mic" style="width:20px;height:20px"></i> Hạng mục Cá nhân</h3>
+            <div class="awards-3">
+              <article class="aw">
+                <div>
+                  <div class="aw-top"><span class="aw-tag" style="background:var(--brand);color:#fff">Top 1 – 5</span></div>
+                  <h3>Best Speaker</h3>
+                  <div class="aw-sub">Diễn giả xuất sắc nhất</div>
+                  <div class="aw-prize nowrap" style="font-size:22px">200.000 VNĐ</div>
+                  <ul class="aw-list">
+                    <li><i data-lucide="check"></i><span>Giấy chứng nhận cá nhân xuất&nbsp;sắc</span></li>
+                    <li><i data-lucide="check"></i><span>Huy chương</span></li>
+                    <li><i data-lucide="check"></i><span>Quà tặng từ Sky-Line &amp; Nhà tài trợ đồng&nbsp;hành</span></li>
+                  </ul>
+                </div>
+                <div class="aw-bonus">
+                  <strong>Đặc biệt:</strong> 3&nbsp;bạn Top&nbsp;1 của mỗi bảng được nhận thêm <strong>Tài trợ 50% lệ phí cho 01&nbsp;suất thi Cambridge trong năm&nbsp;2027</strong>.
+                </div>
+              </article>
+
+              <article class="aw">
+                <div>
+                  <div class="aw-top"><span class="aw-tag">Top 6 – 10</span></div>
+                  <h3>Excellent Speakers</h3>
+                  <div class="aw-sub">Diễn giả xuất sắc</div>
+                  <div class="aw-prize nowrap" style="font-size:22px">200.000 VNĐ</div>
+                  <ul class="aw-list">
+                    <li><i data-lucide="check"></i><span>Giấy chứng nhận cá nhân xuất&nbsp;sắc</span></li>
+                    <li><i data-lucide="check"></i><span>Huy chương</span></li>
+                    <li><i data-lucide="check"></i><span>Quà tặng từ Sky-Line &amp; Nhà tài trợ đồng&nbsp;hành</span></li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="aw">
+                <div>
+                  <div class="aw-top"><span class="aw-tag" style="background:var(--purple-soft);color:var(--purple-light)">Top 11 – 20</span></div>
+                  <h3>Promising Debaters</h3>
+                  <div class="aw-sub">Thí sinh triển vọng</div>
+                  <div class="aw-prize nowrap" style="font-size:22px">100.000 VNĐ</div>
+                  <ul class="aw-list">
+                    <li><i data-lucide="check"></i><span>Giấy chứng nhận cá&nbsp;nhân</span></li>
+                    <li><i data-lucide="check"></i><span>Huy chương</span></li>
+                    <li><i data-lucide="check"></i><span>Quà tặng từ Sky-Line &amp; Nhà tài trợ đồng&nbsp;hành</span></li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Participation Certificate Banner (lên trên 2 thẻ Tổng hợp) -->
+          <div class="cert-banner">
+            <div>
+              <b>Quyền lợi cho mọi thí sinh</b>
+              <p>Mỗi thí sinh tham gia đều được nhận Giấy chứng nhận tham gia cuộc thi <span class="nowrap">Danang Young Debaters 2027</span>.</p>
+            </div>
+            <button class="btn btn-gold" type="button" data-scroll-reg>Đăng ký ngay</button>
+          </div>
+
+          <!-- Tổng hợp (Overall) — 2 thẻ gọn bên dưới -->
+          <div data-award-group="overall" class="award-card overall-mini-grid">
+            <div class="overall-mini-card">
+              <div class="overall-mini-ic"><i data-lucide="star" style="width:18px;height:18px"></i></div>
+              <div>
+                <b>Hạng mục cá nhân · <span>Overall Champion</span></b>
+                <p>Xếp hạng theo tổng điểm cá nhân của ba phần&nbsp;thi.</p>
+              </div>
+            </div>
+            <div class="overall-mini-card">
+              <div class="overall-mini-ic is-purple"><i data-lucide="users" style="width:18px;height:18px"></i></div>
+              <div>
+                <b style="color:var(--purple-light)">Hạng mục đồng đội · <span>Overall Team</span></b>
+                <p>Xếp hạng theo tổng điểm của ba phần&nbsp;thi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Lệ phí tham dự (VSDC .moi.lephi Spotlight — 0đ Miễn phí) -->
+      <section class="moi lephi" id="le-phi" aria-labelledby="lp-h2">
+        <div class="w">
+          <div class="moi-h">
+            <span class="nm-pill"><i data-lucide="gift"></i> Lệ phí tham dự 2027</span>
+            <h2 class="h2" id="lp-h2">Hoàn toàn <span class="gold">miễn&nbsp;phí</span></h2>
+            <p class="muted" style="margin:12px auto 0">
+              <span class="nowrap">DANANG YOUNG DEBATERS 2027</span> do <span class="nowrap">Hệ thống Giáo dục Sky-Line</span> khởi xướng nhằm lan tỏa sân chơi tranh biện tiếng&nbsp;Anh đến học sinh toàn <span class="nowrap">TP. Đà Nẵng</span> — <strong class="nowrap" style="color:#fff">không thu lệ phí (0đ)</strong>.
+            </p>
+          </div>
+
+          <div class="lp-single">
+            <article class="nm-bx lp-ts">
+              <div class="lp-single-body">
+                <span class="aw-tag" style="background:var(--gold);color:var(--ink)">Thí sinh dự thi</span>
+                <h3 style="margin:14px 0 0;font:800 23px/1.28 var(--fh);color:#fff">Chỉ đăng ký theo đội <span class="nowrap">(đủ 3 thí sinh/đội)</span></h3>
+                <p class="lp-gia">0đ <small>Miễn phí 100%</small></p>
+                <ul class="lp-list">
+                  <li><i data-lucide="check-circle-2"></i><span>Tham gia buổi training &amp; briefing chính thức trước ngày&nbsp;thi</span></li>
+                  <li><i data-lucide="check-circle-2"></i><span>Thi đấu trọn vẹn <span class="nowrap">03 vòng</span> Tranh biện có giám khảo nhận&nbsp;xét</span></li>
+                  <li><i data-lucide="check-circle-2"></i><span>Tham dự Debate Showcase và Lễ Tổng kết &amp; Trao&nbsp;giải</span></li>
+                  <li><i data-lucide="check-circle-2"></i><span>Giấy chứng nhận tham&nbsp;dự; huy chương, cúp theo kết&nbsp;quả</span></li>
+                </ul>
+              </div>
+              <button class="btn btn-gold" type="button" data-scroll-reg style="height:52px;padding:0 28px">Đăng ký dự thi miễn phí →</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Hành trình thí sinh (VSDC .steps2 Animated 5-Step Journey) -->
+      <section class="pg" id="hanh-trinh-thi-sinh">
+        <div class="w">
+          <span class="lbl">Hành trình của một thí sinh</span>
+          <h2 class="h2">Từ lúc đăng ký đến <span class="gold nowrap">sân khấu trao giải</span></h2>
+          <ol class="steps2" id="steps2">
+            <li>
+              <b>Đăng ký đội&nbsp;thi</b>
+              <p>Điền đơn đăng ký đội 3&nbsp;thành viên theo đúng bảng&nbsp;đấu (Junior, Intermediate, Senior).</p>
+              <span class="run" aria-hidden="true"></span>
+            </li>
+            <li>
+              <b>Xác nhận &amp;&nbsp;SBD</b>
+              <p>Đội trưởng nhận email xác&nbsp;nhận, số báo&nbsp;danh, lịch trình chi tiết và nhóm thông báo&nbsp;BTC.</p>
+              <span class="run" aria-hidden="true"></span>
+            </li>
+            <li>
+              <b>Briefing</b>
+              <p>Tham dự buổi hướng dẫn luật&nbsp;thi, quy chế công&nbsp;bằng và giải đáp thắc mắc cùng&nbsp;BTC.</p>
+              <span class="run" aria-hidden="true"></span>
+            </li>
+            <li>
+              <b>03&nbsp;Vòng tranh&nbsp;biện</b>
+              <p>Tranh tài trọn vẹn Round&nbsp;1, Round&nbsp;2 và Round&nbsp;3 theo thể thức <span class="nowrap">World Scholar’s Cup</span>.</p>
+              <span class="run" aria-hidden="true"></span>
+            </li>
+            <li>
+              <b>Showcase &amp; Trao&nbsp;giải</b>
+              <p>Thưởng thức Debate Showcase và vinh danh các đội&nbsp;thi, cá nhân xuất&nbsp;sắc.</p>
+              <span class="run" aria-hidden="true"></span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Section 8: Biểu mẫu Đăng ký 7 bước (Gửi trực tiếp về Google Sheet BTC) -->
+      <section class="pg alt" id="dang-ky">
+        <div class="w">
+          <div class="reg-wrap">
+            <div class="sec-head">
+              <div>
+                <span class="lbl">Cổng đăng ký chính thức</span>
+                <h2 class="h2">Đơn đăng ký <span class="gold nowrap">dự thi theo đội</span></h2>
+                <p class="muted">Điền đầy đủ 7&nbsp;mục bên&nbsp;dưới. Thông tin đăng ký sẽ được ghi nhận trực tiếp về hệ thống Ban Tổ chức <span class="nowrap">DANANG YOUNG DEBATERS 2027</span>.</p>
+              </div>
+            </div>
+
+            <form id="team-registration-form">
+              <!-- 01: Thông tin cá nhân (3 thành viên) -->
+              <div class="reg-card">
+                <div class="reg-card-head">
+                  <div class="reg-step-title">
+                    <span class="reg-step-num">01</span>
+                    <div>
+                      <h3>Thông tin cá nhân</h3>
+                      <p>Chỉ nhận đăng ký theo đội — bắt buộc đủ <strong style="color:#00A19A">3&nbsp;thành viên/đội</strong> (không đăng ký&nbsp;lẻ)</p>
+                    </div>
+                  </div>
+                  <span style="font-size:12.5px;color:#D93838;font-weight:600">* Các trường bắt buộc</span>
+                </div>
+
+                <!-- HS 1 -->
+                <div class="student-box">
+                  <div class="student-title"><span class="student-dot"></span><span>Học sinh 1</span></div>
+                  <div class="f-grid-12">
+                    <label class="f-lbl col-5">Họ và tên <span class="rq">*</span><input id="s1-name" type="text" required placeholder="VD: Nguyễn Minh Anh" class="f-inp"></label>
+                    <label class="f-lbl col-4">Ngày tháng năm sinh <span class="rq">*</span><input id="s1-dob" type="date" required class="f-inp"></label>
+                    <label class="f-lbl col-3">Lớp <span class="rq">*</span><input id="s1-grade" type="text" required placeholder="VD: 8/1" class="f-inp"></label>
+                    <label class="f-lbl col-6">Trường <span class="rq">*</span><input id="s1-school" type="text" required placeholder="Tên trường học" class="f-inp"></label>
+                    <label class="f-lbl col-6">SĐT liên hệ (Zalo) / SĐT Phụ huynh <span class="rq">*</span><input id="s1-phone" type="tel" required placeholder="VD: 0905xxxxxx" class="f-inp"></label>
+                  </div>
+                </div>
+
+                <!-- HS 2 -->
+                <div class="student-box">
+                  <div class="student-title"><span class="student-dot" style="background:#D98A1F"></span><span>Học sinh 2</span></div>
+                  <div class="f-grid-12">
+                    <label class="f-lbl col-5">Họ và tên <span class="rq">*</span><input id="s2-name" type="text" required placeholder="VD: Trần Gia Bảo" class="f-inp"></label>
+                    <label class="f-lbl col-4">Ngày tháng năm sinh <span class="rq">*</span><input id="s2-dob" type="date" required class="f-inp"></label>
+                    <label class="f-lbl col-3">Lớp <span class="rq">*</span><input id="s2-grade" type="text" required placeholder="VD: 8/2" class="f-inp"></label>
+                    <label class="f-lbl col-6">Trường <span class="rq">*</span><input id="s2-school" type="text" required placeholder="Tên trường học" class="f-inp"></label>
+                    <label class="f-lbl col-6">SĐT liên hệ (Zalo) / SĐT Phụ huynh <span class="rq">*</span><input id="s2-phone" type="tel" required placeholder="VD: 0905xxxxxx" class="f-inp"></label>
+                  </div>
+                </div>
+
+                <!-- HS 3 -->
+                <div class="student-box">
+                  <div class="student-title"><span class="student-dot" style="background:#7C3AED"></span><span>Học sinh 3</span></div>
+                  <div class="f-grid-12">
+                    <label class="f-lbl col-5">Họ và tên <span class="rq">*</span><input id="s3-name" type="text" required placeholder="VD: Lê Hoàng Nam" class="f-inp"></label>
+                    <label class="f-lbl col-4">Ngày tháng năm sinh <span class="rq">*</span><input id="s3-dob" type="date" required class="f-inp"></label>
+                    <label class="f-lbl col-3">Lớp <span class="rq">*</span><input id="s3-grade" type="text" required placeholder="VD: 8/3" class="f-inp"></label>
+                    <label class="f-lbl col-6">Trường <span class="rq">*</span><input id="s3-school" type="text" required placeholder="Tên trường học" class="f-inp"></label>
+                    <label class="f-lbl col-6">SĐT liên hệ (Zalo) / SĐT Phụ huynh <span class="rq">*</span><input id="s3-phone" type="tel" required placeholder="VD: 0905xxxxxx" class="f-inp"></label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 02: Bảng đấu -->
+              <div class="reg-card">
+                <div class="reg-card-head">
+                  <div class="reg-step-title">
+                    <span class="reg-step-num">02</span>
+                    <div>
+                      <h3>Bảng đấu chọn tham gia <span style="color:#D93838">*</span></h3>
+                      <p>Chọn 01&nbsp;bảng đấu phù hợp với độ tuổi của đội&nbsp;thi</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="f-grid-3">
+                  <label class="div-opt division-option">
+                    <div class="div-opt-top"><span class="div-opt-tag">JUNIOR</span><input type="radio" name="division" value="Bảng Junior (Lớp 4 – Lớp 5)" required style="accent-color:#00A19A;width:16px;height:16px"></div>
+                    <b>Bảng Junior</b>
+                    <small>Lớp 4 – Lớp 5</small>
+                  </label>
+                  <label class="div-opt division-option">
+                    <div class="div-opt-top"><span class="div-opt-tag" style="background:#FEF3C7;color:#92400E">INTERMEDIATE</span><input type="radio" name="division" value="Bảng Intermediate (Lớp 6 – Lớp 8)" required style="accent-color:#00A19A;width:16px;height:16px"></div>
+                    <b>Bảng Intermediate</b>
+                    <small>Lớp 6 – Lớp 8</small>
+                  </label>
+                  <label class="div-opt division-option">
+                    <div class="div-opt-top"><span class="div-opt-tag" style="background:#F3E8FF;color:#6B21A8">SENIOR</span><input type="radio" name="division" value="Bảng Senior (Lớp 9 – Lớp 12)" required style="accent-color:#00A19A;width:16px;height:16px"></div>
+                    <b>Bảng Senior</b>
+                    <small>Lớp 9 – Lớp 12</small>
+                  </label>
+                </div>
+                <p style="margin:14px 0 0;padding:10px 14px;border-radius:10px;background:#F4FBFA;border:1px solid #D5ECEA;font-size:12.5px;color:#4B6361;font-style:italic">
+                  <strong style="font-style:normal;color:#004744">Lưu ý:</strong> Trường hợp các thành viên trong đội khác khối&nbsp;lớp, bảng đấu sẽ được tính theo thành viên lớn tuổi&nbsp;nhất.
+                </p>
+              </div>
+
+              <!-- 03: Tên đội & Kinh nghiệm -->
+              <div class="reg-card">
+                <div class="reg-card-head">
+                  <div class="reg-step-title">
+                    <span class="reg-step-num" style="background:#D98A1F">03</span>
+                    <div>
+                      <h3>Tên đội &amp; Kinh nghiệm tham&nbsp;gia</h3>
+                      <p>Thể hiện dấu ấn riêng của đội tranh&nbsp;biện</p>
+                    </div>
+                  </div>
+                </div>
+                <div style="margin-top:16px;display:grid;gap:16px">
+                  <label class="f-lbl">
+                    Tên đội <span class="rq">*</span>
+                    <input id="team-name" type="text" required placeholder="VD: Rubik Breakers, Sky-Line Pioneers..." class="f-inp">
+                  </label>
+                  <div>
+                    <div class="f-lbl">Kinh nghiệm tham gia cuộc thi về tranh biện <span class="rq">*</span></div>
+                    <div class="exp-row">
+                      <label class="exp-pill"><input type="radio" name="experience" value="Lần đầu tham gia" required><span>Lần đầu tham gia</span></label>
+                      <label class="exp-pill"><input type="radio" name="experience" value="Đã từng tham gia 1-2 giải" required><span>Đã từng tham gia 1–2 giải</span></label>
+                      <label class="exp-pill"><input type="radio" name="experience" value="Đã có nhiều kinh nghiệm" required><span>Đã có nhiều kinh nghiệm</span></label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 04: Đội trưởng -->
+              <div class="reg-card">
+                <div class="reg-card-head">
+                  <div class="reg-step-title">
+                    <span class="reg-step-num" style="background:#7C3AED">04</span>
+                    <div>
+                      <h3>Thông tin học sinh là đội&nbsp;trưởng</h3>
+                      <p>Người đại diện nhận thông báo chính thức từ Ban Tổ&nbsp;chức</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="pick-row">
+                  <span style="font-size:12.5px;color:#536E6C;align-self:center">Chọn nhanh từ Mục&nbsp;1:</span>
+                  <button type="button" data-pick-captain="1" class="pick-btn pick-captain-btn">+ Học sinh 1</button>
+                  <button type="button" data-pick-captain="2" class="pick-btn pick-captain-btn">+ Học sinh 2</button>
+                  <button type="button" data-pick-captain="3" class="pick-btn pick-captain-btn">+ Học sinh 3</button>
+                </div>
+                <div class="f-grid-2">
+                  <label class="f-lbl">Họ và tên đội trưởng <span class="rq">*</span><input id="captain-name" type="text" required placeholder="Nhập hoặc chọn nhanh ở trên" class="f-inp"></label>
+                  <label class="f-lbl">Email liên hệ của đội trưởng <span class="rq">*</span><input id="captain-email" type="email" required placeholder="VD: doitruong@email.com" class="f-inp"></label>
+                </div>
+              </div>
+
+              <!-- 05: Giáo viên hướng dẫn -->
+              <div class="reg-card">
+                <div class="reg-card-head" style="border-bottom:0;padding-bottom:0">
+                  <div class="reg-step-title">
+                    <span class="reg-step-num" style="background:#005753">05</span>
+                    <div>
+                      <h3>Thông tin giáo viên hướng&nbsp;dẫn <span style="font-size:12.5px;font-weight:500;color:#64748B">(Không bắt buộc)</span></h3>
+                      <p>Đội có giáo viên hướng dẫn tham gia cùng đến từ trường / trung tâm tiếng&nbsp;Anh</p>
+                    </div>
+                  </div>
+                  <label class="switch-lbl" aria-label="Có giáo viên hướng dẫn">
+                    <input id="has-coach-toggle" type="checkbox">
+                    <span class="switch-slider"></span>
+                  </label>
+                </div>
+                <div id="coach-fields" class="f-grid-2 hidden" style="padding-top:16px;border-top:1px solid #E2EFEE">
+                  <label class="f-lbl">Họ và tên giáo viên hướng dẫn<input id="coach-name" type="text" placeholder="VD: Thầy/Cô Nguyễn Văn A" class="f-inp"></label>
+                  <label class="f-lbl">Số điện thoại (Zalo) giáo viên<input id="coach-phone" type="tel" placeholder="VD: 0912xxxxxx" class="f-inp"></label>
+                  <label class="f-lbl">Email giáo viên<input id="coach-email" type="email" placeholder="VD: giaovien@school.edu.vn" class="f-inp"></label>
+                  <label class="f-lbl">Trường / Trung tâm tiếng Anh<input id="coach-org" type="text" placeholder="Tên trường hoặc trung tâm" class="f-inp"></label>
+                </div>
+              </div>
+
+              <!-- 06: Nguồn biết đến -->
+              <div class="reg-card">
+                <div class="reg-card-head">
+                  <div class="reg-step-title">
+                    <span class="reg-step-num" style="background:#006B66">06</span>
+                    <div>
+                      <h3>Nguồn biết đến cuộc&nbsp;thi <span style="font-size:12.5px;font-weight:500;color:#64748B">(Không bắt buộc)</span></h3>
+                      <p>Bạn/Đội thi biết đến cuộc thi qua kênh&nbsp;nào? (Có thể chọn nhiều đáp&nbsp;án)</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="f-grid-2">
+                  <label class="chk-card"><input type="checkbox" name="source" value="Fanpage / Facebook / TikTok"><span>Fanpage / Facebook / TikTok</span></label>
+                  <label class="chk-card"><input type="checkbox" name="source" value="Trường học / Giáo viên chủ nhiệm"><span>Trường học / Giáo viên chủ nhiệm</span></label>
+                  <label class="chk-card"><input type="checkbox" name="source" value="Trung tâm tiếng Anh"><span>Trung tâm tiếng Anh</span></label>
+                  <label class="chk-card"><input type="checkbox" name="source" value="Bạn bè / Phụ huynh giới thiệu"><span>Bạn bè / Phụ huynh giới thiệu</span></label>
+                  <label class="chk-card" style="grid-column:1 / -1">
+                    <input id="source-other-check" type="checkbox" name="source" value="Khác">
+                    <span>Khác</span>
+                    <input id="source-other-text" type="text" placeholder="Ghi rõ nguồn khác..." class="f-inp hidden" style="margin-top:0;height:34px;flex:1">
+                  </label>
+                </div>
+              </div>
+
+              <!-- 07: Cam kết -->
+              <div class="reg-card">
+                <div class="reg-card-head">
+                  <div class="reg-step-title">
+                    <span class="reg-step-num" style="background:#C23B3B">07</span>
+                    <div>
+                      <h3>Cam kết thông tin &amp; Thể&nbsp;lệ <span style="color:#D93838">*</span></h3>
+                      <p>Vui lòng đọc kỹ và xác nhận trước khi gửi&nbsp;đơn</p>
+                    </div>
+                  </div>
+                </div>
+                <label class="chk-card" style="margin-top:16px;align-items:flex-start">
+                  <input id="agree-terms" type="checkbox" required style="margin-top:3px">
+                  <span>Tôi xác nhận mọi thông tin đăng ký là chính&nbsp;xác, đồng ý với thể lệ cuộc&nbsp;thi và cho phép BTC sử dụng hình ảnh/video tại sự kiện cho mục đích truyền&nbsp;thông. <strong style="color:#D93838">*</strong></span>
+                </label>
+              </div>
+
+              <!-- Submit -->
+              <div class="reg-card reg-submit-card">
+                <p style="margin:0 auto 18px;max-width:60ch;font-size:13px;color:#536E6C">
+                  <strong style="color:#00A19A">Lưu ý:</strong> Cổng đăng ký sẽ mở từ ngày <strong class="nowrap">21/12/2026</strong> đến hết ngày <strong class="nowrap">31/12/2026</strong>. Ban Tổ chức (BTC) có thể đóng cổng sớm hơn dự&nbsp;kiến nếu đã tiếp nhận đủ số lượng thí sinh tham&nbsp;gia.
+                </p>
+                <button id="submit-registration-btn" type="submit" class="btn btn-teal" style="height:52px;padding:0 34px;font-size:15.5px">
+                  <span>Gửi đơn đăng ký</span>
+                  <i data-lucide="arrow-right" style="width:18px;height:18px"></i>
+                </button>
+                <div id="form-submit-result" class="reg-result hidden"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer (VSDC Structure + Official Sky-Line Logo) -->
+  <footer id="lien-he">
+    <div class="w">
+      <div class="f-top2">
+        <div class="f-logos">
+          <div class="f-logo-wrap">
+            <img src="images/skyline-logo.png" alt="Logo Hệ thống Giáo dục Sky-Line" class="f-logo-img">
+            <span class="f-logo-sep" aria-hidden="true"></span>
+            <div>
+              <div class="nowrap" style="font:800 16px/1.2 var(--fh);color:#fff">DANANG YOUNG DEBATERS 2027</div>
+              <div class="nowrap" style="font-size:12px;color:var(--ice);margin-top:2px">Hệ thống Giáo dục Sky-Line</div>
+            </div>
+          </div>
+          <p>
+            “Empowering Young Voices – Inspiring Critical Thinkers” — Sân chơi tranh biện tiếng&nbsp;Anh chuẩn mực do <span class="nowrap">Hệ thống Giáo dục Sky-Line</span> tổ&nbsp;chức cho học sinh <span class="nowrap">lớp 4 – lớp 12</span> toàn <span class="nowrap">TP. Đà Nẵng</span> theo thể thức <span class="nowrap">World Scholar’s Cup</span>.
+          </p>
+        </div>
+
+        <div class="f-col">
+          <h4>Liên hệ BTC chương trình</h4>
+          <div class="f-item"><i data-lucide="user"></i><span><strong>Bà:</strong> Hoàng Thị Như&nbsp;Ý</span></div>
+          <a href="tel:0329477564"><i data-lucide="phone"></i><span>0329477564</span></a>
+          <a href="mailto:yhtn@skylineschool.edu.vn"><i data-lucide="mail"></i><span>yhtn@skylineschool.edu.vn</span></a>
+          <div class="f-item"><i data-lucide="map-pin"></i><span>Sky-Line Riverside – Lô&nbsp;A2.4 Trần Đăng&nbsp;Ninh, Phường Hòa&nbsp;Cường, <span class="nowrap">TP. Đà Nẵng</span></span></div>
+        </div>
+
+        <div class="f-col">
+          <h4>Điều hướng nhanh</h4>
+          <a href="#quy-mo"><i data-lucide="chevron-right"></i><span>Quy mô &amp; 3 bảng đấu</span></a>
+          <a href="#luat-thi"><i data-lucide="chevron-right"></i><span>Thể thức &amp; Speaking Rules</span></a>
+          <a href="#giai-thuong"><i data-lucide="chevron-right"></i><span>Giải thưởng trên mỗi bảng</span></a>
+          <a href="#le-phi"><i data-lucide="chevron-right"></i><span>Lệ phí tham dự (Miễn phí)</span></a>
+          <a href="#dang-ky"><i data-lucide="chevron-right"></i><span>Đăng ký dự thi theo đội</span></a>
+        </div>
+      </div>
+
+      <div class="f-bot">
+        <span>© 2027 <span class="nowrap">DANANG YOUNG DEBATERS</span> · <span class="nowrap">Hệ thống Giáo dục Sky-Line</span>.</span>
+        <span class="nowrap">Empowering Young Voices – Inspiring Critical Thinkers</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Registration Success Modal -->
+  <div id="success-modal" class="smodal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="success-modal-title">
+    <div id="success-modal-card" class="smodal-card">
+      <div class="smodal-head">
+        <button id="success-modal-close-x" type="button" class="smodal-close-x" aria-label="Đóng thông báo">
+          <i data-lucide="x" style="width:18px;height:18px"></i>
+        </button>
+        <div class="smodal-icon">
+          <i data-lucide="check-circle-2" style="width:32px;height:32px"></i>
+        </div>
+        <div class="smodal-badge">DANANG YOUNG DEBATERS 2027</div>
+        <h3 id="success-modal-title">Chúc mừng đăng ký thành&nbsp;công!</h3>
+        <p>Đơn đăng ký đội thi của bạn đã được gửi đến Ban Tổ&nbsp;chức.</p>
+      </div>
+
+      <div class="smodal-body">
+        <div class="smodal-rows">
+          <div class="smodal-row">
+            <span>Tên đội thi:</span>
+            <strong id="modal-team-name">—</strong>
+          </div>
+          <div class="smodal-row">
+            <span>Bảng đấu:</span>
+            <strong id="modal-division">—</strong>
+          </div>
+          <div class="smodal-row">
+            <span>Đội trưởng:</span>
+            <strong id="modal-captain">—</strong>
+          </div>
+          <div class="smodal-row">
+            <span>Email xác nhận:</span>
+            <strong id="modal-email" style="color:#00A19A;word-break:break-all">—</strong>
+          </div>
+        </div>
+
+        <div class="smodal-note">
+          <p><strong>Bước tiếp theo:</strong> Đội trưởng vui lòng kiểm tra email để nhận thư xác&nbsp;nhận, số báo&nbsp;danh (SBD) và lịch buổi training chính thức từ Ban Tổ&nbsp;chức.</p>
+          <p>Cần hỗ trợ thêm, vui lòng liên hệ BTC: <strong class="nowrap">Bà Hoàng Thị Như Ý – 0329 477 564</strong>.</p>
+        </div>
+
+        <div class="smodal-actions">
+          <button id="success-modal-home-btn" type="button" class="btn btn-teal">
+            <span>Hoàn tất &amp; Về đầu trang</span>
+            <i data-lucide="arrow-up" style="width:16px;height:16px"></i>
+          </button>
+          <button id="success-modal-close-btn" type="button" class="btn-close-light">Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden" role="status" aria-live="polite">
+    <i data-lucide="check-circle-2"></i>
+    <span id="toast-text">Đã cập nhật!</span>
+  </div>
+
+  <script>
+    (function () {
+      if (window.lucide) window.lucide.createIcons();
+
+      // 1. Scroll Progress Bar & Sticky Nav Blur
+      const bar = document.getElementById("bar");
+      const nav = document.getElementById("nav");
+      function onScroll() {
+        const y = window.scrollY;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        if (bar && max > 0) bar.style.transform = `scaleX(${Math.min(1, y / max)})`;
+        if (nav) nav.classList.toggle("on", y > 24);
+      }
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+
+      // 2. Mobile Burger Drawer
+      const burger = document.getElementById("burger");
+      const mnav = document.getElementById("mnav");
+      if (burger && mnav) {
+        burger.addEventListener("click", () => {
+          const open = burger.getAttribute("aria-expanded") === "true";
+          burger.setAttribute("aria-expanded", String(!open));
+          mnav.hidden = open;
+        });
+        mnav.querySelectorAll("a").forEach((a) => {
+          a.addEventListener("click", () => {
+            burger.setAttribute("aria-expanded", "false");
+            mnav.hidden = true;
+          });
+        });
+      }
+
+      // 3. Language Switcher (VIE / ENG)
+      const i18n = {
+        vi: {
+          countdown_label: "Đóng đơn sau:",
+          nav_days: "ngày",
+          btn_register: "Đăng ký",
+          nav_about: "Giới thiệu",
+          nav_info_short: "Thông tin",
+          nav_format_short: "Thể thức",
+          nav_scale: "Quy mô",
+          scale_kicker: "Quy mô giải đấu",
+          nav_format: "Thể thức 2027",
+          nav_rules: "Luật thi",
+          nav_schedule: "Một ngày thi",
+          nav_awards: "Giải thưởng",
+          nav_fees: "Lệ phí",
+          nav_journey: "Hành trình thí sinh",
+          nav_faq: "FAQ",
+          nav_contact: "Liên hệ",
+          breadcrumb_home: "Trang chủ",
+          breadcrumb_info: "Thông tin giải đấu",
+          hero_badge: "Hệ thống Giáo dục Sky-Line · Thể thức World Scholar's Cup",
+          hero_title: "THÔNG TIN GIẢI ĐẤU",
+          hero_subtitle: "DANANG YOUNG DEBATERS 2027 là sân chơi tranh biện tiếng Anh do Hệ thống Giáo dục Sky-Line khởi xướng, hướng đến kiến tạo một sân chơi chuẩn mực và kết nối cao dành cho học sinh từ lớp 4 đến lớp 12 trên toàn địa bàn TP. Đà Nẵng theo thể thức World Scholar’s Cup.",
+          stat_age_val: "9 – 18 tuổi",
+          stat_scope_val: "TP. Đà Nẵng",
+          stat_team_val: "Đội 3 thí sinh",
+          stat_div_val: "3 bảng đấu",
+          stat_round_val: "3 vòng thi",
+          hero_cta_primary: "Đăng ký dự thi 2027",
+          hero_cta_secondary: "Xem thể thức mới",
+          about_kicker: "DANANG YOUNG DEBATERS 2027",
+          format_kicker: "Nhịp một trận đấu"
+        },
+        en: {
+          countdown_label: "Closes in:",
+          nav_days: "days",
+          btn_register: "Register",
+          nav_about: "About",
+          nav_info_short: "Info",
+          nav_format_short: "Format",
+          nav_scale: "Scale",
+          scale_kicker: "Tournament Scale",
+          nav_format: "2027 Format",
+          nav_rules: "Rules",
+          nav_schedule: "Schedule",
+          nav_awards: "Awards",
+          nav_fees: "Fees",
+          nav_journey: "Scholar Path",
+          nav_faq: "FAQ",
+          nav_contact: "Contact",
+          breadcrumb_home: "Home",
+          breadcrumb_info: "Tournament Info",
+          hero_badge: "Sky-Line Education System · World Scholar's Cup Format",
+          hero_title: "TOURNAMENT INFORMATION",
+          hero_subtitle: "DANANG YOUNG DEBATERS 2027 is an English debating arena initiated by Sky-Line Education System for Grades 4–12 students across Da Nang City, held in World Scholar's Cup format.",
+          stat_age_val: "9 – 18 yrs",
+          stat_scope_val: "Da Nang City",
+          stat_team_val: "Teams of 3",
+          stat_div_val: "3 Divisions",
+          stat_round_val: "3 Rounds",
+          hero_cta_primary: "Register for 2027",
+          hero_cta_secondary: "Explore 2027 Format",
+          about_kicker: "DANANG YOUNG DEBATERS 2027",
+          format_kicker: "Match Flow"
+        }
+      };
+
+      const langSwitch = document.getElementById("langSwitch");
+      if (langSwitch) {
+        langSwitch.addEventListener("click", () => {
+          const next = langSwitch.getAttribute("data-cur") === "vi" ? "en" : "vi";
+          langSwitch.setAttribute("data-cur", next);
+          const dict = i18n[next];
+          document.querySelectorAll("[data-i18n]").forEach((el) => {
+            const key = el.getAttribute("data-i18n");
+            if (dict[key]) el.textContent = dict[key];
+          });
+          showToast(next === "vi" ? "Đã chuyển sang Tiếng Việt" : "Switched to English");
+        });
+      }
+
+      // 4. Real-Time Countdown Timer (21/12/2026 00:00 -> 31/12/2026 23:59:59 ICT)
+      const countdownEl = document.getElementById("countdown-display");
+      const countdownLabelEl = document.getElementById("reg-countdown-label");
+      const cdD = document.getElementById("cd-d");
+      const cdH = document.getElementById("cd-h");
+      const cdM = document.getElementById("cd-m");
+      const cdS = document.getElementById("cd-s");
+      const openTimeMs = new Date("2026-12-21T00:00:00+07:00").getTime();
+      const closeTimeMs = new Date("2026-12-31T23:59:59+07:00").getTime();
+      const pad = (n) => String(n).padStart(2, "0");
+
+      function tick() {
+        const now = Date.now();
+        let target = closeTimeMs;
+        if (now < openTimeMs) {
+          target = openTimeMs;
+          if (countdownLabelEl) countdownLabelEl.textContent = "Mở đơn sau:";
+        } else if (now <= closeTimeMs) {
+          target = closeTimeMs;
+          if (countdownLabelEl) countdownLabelEl.textContent = "Đóng đơn sau:";
+        } else {
+          if (countdownLabelEl) countdownLabelEl.textContent = "Trạng thái:";
+          if (countdownEl) countdownEl.textContent = "Đã hết hạn nhận đơn";
+          return;
+        }
+        const diffSec = Math.max(0, Math.floor((target - now) / 1000));
+        if (cdD) cdD.textContent = pad(Math.floor(diffSec / 86400));
+        if (cdH) cdH.textContent = pad(Math.floor((diffSec % 86400) / 3600));
+        if (cdM) cdM.textContent = pad(Math.floor((diffSec % 3600) / 60));
+        if (cdS) cdS.textContent = pad(diffSec % 60);
+      }
+      tick();
+      setInterval(tick, 1000);
+
+      // 5. Sticky Subnav Scroll Spy
+      const subLinks = document.querySelectorAll(".subnav a[data-section]");
+      const navSections = Array.from(subLinks)
+        .map((a) => document.getElementById(a.getAttribute("data-section")))
+        .filter(Boolean);
+      if ("IntersectionObserver" in window) {
+        const obs = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((e) => {
+              if (e.isIntersecting) {
+                const id = e.target.id;
+                subLinks.forEach((a) => a.classList.toggle("on", a.getAttribute("data-section") === id));
+              }
+            });
+          },
+          { rootMargin: "-28% 0px -60% 0px" }
+        );
+        navSections.forEach((s) => obs.observe(s));
+      }
+
+      // 6. VSDC Dynamic SVG Zigzag Debate Flow
+      const mflow = document.getElementById("mflow");
+      const mfl = document.getElementById("mfl");
+      const flowSteps = Array.from(document.querySelectorAll("#mflow .mst")).sort(
+        (a, b) => Number(a.dataset.step) - Number(b.dataset.step)
+      );
+      const connLabels = ["1′", "1′", "1′", "1′", "1′", "1′30″", "ngay sau", ""];
+      let flowPaths = [];
+      let flowBadges = [];
+      let activeStep = 3;
+      let flowTimer = null;
+
+      function drawFlowConnectors() {
+        if (!mflow || !mfl) return;
+        mfl.querySelectorAll("path.mln").forEach((p) => p.remove());
+        mflow.querySelectorAll(".mlab").forEach((l) => l.remove());
+        flowPaths = [];
+        flowBadges = [];
+
+        if (window.innerWidth <= 640) return;
+
+        const box = mflow.getBoundingClientRect();
+        const rects = flowSteps.map((el) => {
+          const r = el.getBoundingClientRect();
+          return {
+            l: r.left - box.left,
+            r: r.right - box.left,
+            t: r.top - box.top,
+            b: r.bottom - box.top,
+            cx: r.left - box.left + r.width / 2,
+            cy: r.top - box.top + r.height / 2
+          };
+        });
+
+        for (let i = 0; i < rects.length - 1; i++) {
+          const a = rects[i];
+          const b = rects[i + 1];
+          let x1, y1, x2, y2;
+
+          if (Math.abs(a.cy - b.cy) < 12) {
+            if (b.cx > a.cx) {
+              x1 = a.r + 4; y1 = a.cy; x2 = b.l - 6; y2 = b.cy;
+            } else {
+              x1 = a.l - 4; y1 = a.cy; x2 = b.r + 6; y2 = b.cy;
+            }
+          } else if (i === 5) {
+            x1 = a.cx; y1 = a.b + 4; x2 = b.cx; y2 = b.t - 6;
+          } else if (i === 7) {
+            x1 = a.cx; y1 = a.b + 4; x2 = a.cx; y2 = b.t - 6;
+          } else {
+            x1 = a.l + 18; y1 = a.b + 4; x2 = b.r - 18; y2 = b.t - 6;
+          }
+
+          const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+          path.setAttribute("class", "mln");
+          path.setAttribute("d", `M ${x1} ${y1} L ${x2} ${y2}`);
+          mfl.appendChild(path);
+          flowPaths.push(path);
+
+          if (connLabels[i]) {
+            const lab = document.createElement("span");
+            lab.className = "mlab";
+            lab.textContent = connLabels[i];
+            lab.style.left = `${(x1 + x2) / 2}px`;
+            lab.style.top = `${(y1 + y2) / 2}px`;
+            mflow.appendChild(lab);
+            flowBadges.push({ idx: i, el: lab });
+          }
+        }
+        highlightStep(activeStep);
+      }
+
+      function highlightStep(idx) {
+        activeStep = idx;
+        flowSteps.forEach((el, i) => el.classList.toggle("on", i === idx));
+        flowPaths.forEach((p, i) => p.classList.toggle("on", i === idx - 1));
+        flowBadges.forEach((b) => b.el.classList.toggle("on", b.idx === idx - 1));
+      }
+
+      flowSteps.forEach((el) => {
+        el.addEventListener("click", () => {
+          if (flowTimer) { clearInterval(flowTimer); flowTimer = null; }
+          highlightStep(Number(el.dataset.step));
+        });
+      });
+
+      window.addEventListener("resize", drawFlowConnectors);
+      requestAnimationFrame(drawFlowConnectors);
+      flowTimer = setInterval(() => highlightStep((activeStep + 1) % flowSteps.length), 2800);
+
+      // 8. 5-Step Journey Animated Progress Bar (.steps2)
+      const stepLis = Array.from(document.querySelectorAll("#steps2 li"));
+      let stepIdx = 0;
+      function cycleSteps() {
+        stepLis.forEach((li, i) => {
+          li.classList.toggle("on", i === stepIdx);
+          li.classList.toggle("done", i < stepIdx);
+        });
+        stepIdx = (stepIdx + 1) % stepLis.length;
+      }
+      if (stepLis.length) {
+        cycleSteps();
+        setInterval(cycleSteps, 2400);
+      }
+
+      // 9. Schedule Filter
+      const schedBtns = document.querySelectorAll(".sched-btn");
+      const schedMorning = document.getElementById("sched-morning");
+      const schedAfternoon = document.getElementById("sched-afternoon");
+      const timelineGrid = document.getElementById("timeline-grid-wrapper");
+      schedBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const val = btn.dataset.sched;
+          schedBtns.forEach((b) => b.classList.toggle("active", b === btn));
+          schedMorning.classList.toggle("hidden", val === "afternoon");
+          schedAfternoon.classList.toggle("hidden", val === "morning");
+          timelineGrid.classList.toggle("single-col", val !== "all");
+        });
+      });
+
+      // 10. Awards Filter
+      const awardBtns = document.querySelectorAll(".award-filter-btn");
+      const awardCards = document.querySelectorAll(".award-card");
+      awardBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const val = btn.dataset.award;
+          awardBtns.forEach((b) => b.classList.toggle("active", b === btn));
+          awardCards.forEach((c) => c.classList.toggle("hidden", val !== "all" && c.dataset.awardGroup !== val));
+        });
+      });
+
+      // 11. Registration Success Modal
+      const successModal = document.getElementById("success-modal");
+      const modalTeamName = document.getElementById("modal-team-name");
+      const modalDivision = document.getElementById("modal-division");
+      const modalCaptain = document.getElementById("modal-captain");
+      const modalEmail = document.getElementById("modal-email");
+      const closeModalX = document.getElementById("success-modal-close-x");
+      const closeModalBtn = document.getElementById("success-modal-close-btn");
+      const homeModalBtn = document.getElementById("success-modal-home-btn");
+
+      function openSuccessModal(data) {
+        if (!successModal) return;
+        modalTeamName.textContent = data.teamName || "—";
+        modalDivision.textContent = data.division || "—";
+        modalCaptain.textContent = data.captainName || "—";
+        modalEmail.textContent = data.captainEmail || "—";
+        successModal.classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeSuccessModal() {
+        if (!successModal) return;
+        successModal.classList.add("hidden");
+        document.body.style.overflow = "";
+      }
+
+      if (closeModalX) closeModalX.addEventListener("click", closeSuccessModal);
+      if (closeModalBtn) closeModalBtn.addEventListener("click", closeSuccessModal);
+      if (homeModalBtn) {
+        homeModalBtn.addEventListener("click", () => {
+          closeSuccessModal();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+      if (successModal) {
+        successModal.addEventListener("click", (evt) => {
+          if (evt.target === successModal) closeSuccessModal();
+        });
+      }
+      document.addEventListener("keydown", (evt) => {
+        if (evt.key === "Escape" && successModal && !successModal.classList.contains("hidden")) {
+          closeSuccessModal();
+        }
+      });
+
+      // 13. 7-Step Team Registration Form -> Live Google Sheet Apps Script Webhook
+      const GOOGLE_SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbydUrJdMCjlqJD4WmHebNZINKbqiNuTTDdn6rna01hd9lgWz7NztHkSMXjZ1Iw0ZoEx/exec";
+
+      function scrollToReg() {
+        const el = document.getElementById("dang-ky");
+        if (el) el.scrollIntoView({ behavior: "smooth" });
+      }
+      document.querySelectorAll("[data-scroll-reg]").forEach((btn) => {
+        btn.addEventListener("click", scrollToReg);
+      });
+
+      function refreshDivisionStyles() {
+        document.querySelectorAll(".division-option").forEach((card) => {
+          card.classList.toggle("is-picked", card.querySelector("input").checked);
+        });
+      }
+      document.querySelectorAll('input[name="division"]').forEach((r) => {
+        r.addEventListener("change", refreshDivisionStyles);
+      });
+
+      const captainInput = document.getElementById("captain-name");
+      document.querySelectorAll(".pick-captain-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = btn.dataset.pickCaptain;
+          const inp = document.getElementById("s" + idx + "-name");
+          const val = inp ? inp.value.trim() : "";
+          if (!val) {
+            showToast("Bạn hãy nhập tên Học sinh " + idx + " ở Mục 1 trước nhé!");
+            if (inp) inp.focus();
+            return;
+          }
+          captainInput.value = val;
+          showToast("Đã chọn " + val + " làm đội trưởng");
+        });
+      });
+
+      const coachToggle = document.getElementById("has-coach-toggle");
+      const coachFields = document.getElementById("coach-fields");
+      coachToggle.addEventListener("change", () => coachFields.classList.toggle("hidden", !coachToggle.checked));
+
+      const otherCheck = document.getElementById("source-other-check");
+      const otherText = document.getElementById("source-other-text");
+      otherCheck.addEventListener("change", () => {
+        otherText.classList.toggle("hidden", !otherCheck.checked);
+        if (otherCheck.checked) otherText.focus();
+      });
+
+      const teamForm = document.getElementById("team-registration-form");
+      const submitBtn = document.getElementById("submit-registration-btn");
+      const submitResult = document.getElementById("form-submit-result");
+
+      teamForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const divRadio = teamForm.querySelector('input[name="division"]:checked');
+        const expRadio = teamForm.querySelector('input[name="experience"]:checked');
+        if (!divRadio || !expRadio) {
+          showToast("Vui lòng chọn Bảng đấu và Kinh nghiệm tham gia!");
+          return;
+        }
+        const checkedSources = Array.from(teamForm.querySelectorAll('input[name="source"]:checked')).map((cb) =>
+          cb.value === "Khác" && otherText.value.trim() ? "Khác: " + otherText.value.trim() : cb.value
+        );
+
+        const teamNameVal = document.getElementById("team-name").value.trim();
+        const payload = {
+          timestamp: new Date().toLocaleString("vi-VN"),
+          division: divRadio.value,
+          teamName: teamNameVal,
+          experience: expRadio.value,
+          s1: {
+            name: document.getElementById("s1-name").value.trim(),
+            dob: document.getElementById("s1-dob").value,
+            grade: document.getElementById("s1-grade").value.trim(),
+            school: document.getElementById("s1-school").value.trim(),
+            phone: document.getElementById("s1-phone").value.trim()
+          },
+          s2: {
+            name: document.getElementById("s2-name").value.trim(),
+            dob: document.getElementById("s2-dob").value,
+            grade: document.getElementById("s2-grade").value.trim(),
+            school: document.getElementById("s2-school").value.trim(),
+            phone: document.getElementById("s2-phone").value.trim()
+          },
+          s3: {
+            name: document.getElementById("s3-name").value.trim(),
+            dob: document.getElementById("s3-dob").value,
+            grade: document.getElementById("s3-grade").value.trim(),
+            school: document.getElementById("s3-school").value.trim(),
+            phone: document.getElementById("s3-phone").value.trim()
+          },
+          captainName: captainInput.value.trim(),
+          captainEmail: document.getElementById("captain-email").value.trim(),
+          hasCoach: coachToggle.checked,
+          coachName: coachToggle.checked ? document.getElementById("coach-name").value.trim() : "",
+          coachPhone: coachToggle.checked ? document.getElementById("coach-phone").value.trim() : "",
+          coachEmail: coachToggle.checked ? document.getElementById("coach-email").value.trim() : "",
+          coachOrg: coachToggle.checked ? document.getElementById("coach-org").value.trim() : "",
+          sources: checkedSources.join("; "),
+          agreed: document.getElementById("agree-terms").checked
+        };
+
+        submitBtn.disabled = true;
+        try {
+          await fetch(GOOGLE_SHEET_WEBHOOK_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(payload)
+          });
+          submitResult.className = "reg-result";
+          submitResult.innerHTML = `<strong>Đăng ký thành công cho đội "${teamNameVal.replace(/</g, "&lt;")}"!</strong> Thông tin của đội đã được gửi đến Ban Tổ chức DANANG YOUNG DEBATERS 2027. Đội trưởng sẽ nhận thông báo xác nhận qua email trong thời gian sớm nhất.`;
+          openSuccessModal(payload);
+          teamForm.reset();
+          refreshDivisionStyles();
+          coachFields.classList.add("hidden");
+          otherText.classList.add("hidden");
+          showToast("Đã gửi đơn đăng ký thành công!");
+        } catch (err) {
+          submitResult.className = "reg-result is-error";
+          submitResult.innerHTML = "<strong>Không thể gửi đơn lúc này.</strong> Vui lòng kiểm tra kết nối mạng và thử bấm gửi lại, hoặc liên hệ BTC qua SĐT 0329477564.";
+          showToast("Lỗi kết nối, vui lòng thử lại!");
+        } finally {
+          submitBtn.disabled = false;
+        }
+      });
+
+      // 14. Toast Helper
+      let toastTimer = null;
+      const toast = document.getElementById("toast");
+      const toastText = document.getElementById("toast-text");
+      function showToast(msg) {
+        toastText.textContent = msg;
+        toast.classList.remove("hidden");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.add("hidden"), 2600);
+      }
+    })();
+  </script>
+</body>
+</html>
